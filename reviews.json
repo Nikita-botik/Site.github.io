@@ -1,0 +1,619 @@
+{
+    "reviews": [
+        {
+            "position": 1,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2w5MGNVWnJZUzFVWDFKTU1YWkZORlp5VkdSb1gxRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOl90cUZrYS1UX1JMMXZFNFZyVGRoX1E%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "тиждень тому",
+            "iso_date": "2026-11-19T15:15:06Z",
+            "iso_date_of_last_edit": "2026-11-19T15:15:06Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2w5MGNVWnJZUzFVWDFKTU1YWkZORlp5VkdSb1gxRRAB",
+            "user": {
+                "name": "Дарья Шведова",
+                "link": "https://www.google.com/maps/contrib/108172353457185745817/reviews?hl=uk",
+                "contributor_id": "108172353457185745817",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjU5UTqYtNgL2093tUk_v7HvH99Bh3pldNVEbShlZBxwZdhoKyRNHA=s64-c-rp-mo-ba12-br100",
+                "local_guide": true,
+                "reviews": 20,
+                "photos": 7
+            },
+            "snippet": "Чоловік постійно ходить до майстра Юлії, дуже задоволені🤗",
+            "extracted_snippet": {
+                "original": "Чоловік постійно ходить до майстра Юлії, дуже задоволені🤗"
+            },
+            "likes": 0,
+            "response": {
+                "date": "тиждень тому",
+                "iso_date_of_last_edit": "2026-11-19T15:26:13Z",
+                "snippet": "Дякуєм , за вашу оцінку . Для нас це важливо ",
+                "extracted_snippet": {
+                    "original": "Дякуєм , за вашу оцінку . Для нас це важливо "
+                }
+            }
+        },
+        {
+            "position": 2,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pWc2NtZGhUV05SV2tNM1JXTlVkV3BOYjBaWVZuYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOjVscmdhTWNRWkM3RWNUdWpNb0ZYVnc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "3 місяці тому",
+            "iso_date": "2026-08-05T08:38:25Z",
+            "iso_date_of_last_edit": "2026-08-05T08:38:25Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pWc2NtZGhUV05SV2tNM1JXTlVkV3BOYjBaWVZuYxAB",
+            "user": {
+                "name": "Danil Suprun",
+                "link": "https://www.google.com/maps/contrib/103960059554575698685/reviews?hl=uk",
+                "contributor_id": "103960059554575698685",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUwOd_IDMKPN2IwYHaehYuBvtm_50wNLoXFE5D8wC8voYdauMAo=s64-c-rp-mo-br100",
+                "reviews": 3,
+                "photos": 0
+            },
+            "snippet": "10/10",
+            "extracted_snippet": {
+                "original": "10/10"
+            },
+            "likes": 0
+        },
+        {
+            "position": 3,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25ka0xVUTNiSFZUUVVsblpUSTVZVll5YUhGVE9HYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOndkLUQ3bHVTQUlnZTI5YVYyaHFTOGc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "3 місяці тому",
+            "iso_date": "2026-08-04T08:46:49Z",
+            "iso_date_of_last_edit": "2026-08-04T08:46:49Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25ka0xVUTNiSFZUUVVsblpUSTVZVll5YUhGVE9HYxAB",
+            "user": {
+                "name": "Саша Легкий",
+                "link": "https://www.google.com/maps/contrib/102334063490125057330/reviews?hl=uk",
+                "contributor_id": "102334063490125057330",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjX9INe__6xkQPAigxBqE9zJAqtcBoHnITs7wkV0pVZDd17akDsR=s64-c-rp-mo-br100",
+                "reviews": 2,
+                "photos": 0
+            },
+            "snippet": "Найкращий барбер, якого я зустрічав!\nЗавжди ідеально розуміє, що потрібно, руки — золоті. Стрижка виходить саме такою, як хочеш, атмосфера спокійна і приємна, а результат тримається довго. Рекомендую всім, хто цінує якість і професіоналізм.",
+            "extracted_snippet": {
+                "original": "Найкращий барбер, якого я зустрічав!\nЗавжди ідеально розуміє, що потрібно, руки — золоті. Стрижка виходить саме такою, як хочеш, атмосфера спокійна і приємна, а результат тримається довго. Рекомендую всім, хто цінує якість і професіоналізм."
+            },
+            "details": {
+                "ціна": "500–1 000 ₴"
+            },
+            "likes": 0
+        },
+        {
+            "position": 4,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xSTk1XWjNXbEZtWW5OV1V6WkNVak0xVlUxMFZtYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlRNMWZ3WlFmYnNWUzZCUjM1VU10Vmc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-28T07:12:46Z",
+            "iso_date_of_last_edit": "2026-07-28T07:12:46Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xSTk1XWjNXbEZtWW5OV1V6WkNVak0xVlUxMFZtYxAB",
+            "user": {
+                "name": "Костя",
+                "link": "https://www.google.com/maps/contrib/111976169924559936608/reviews?hl=uk",
+                "contributor_id": "111976169924559936608",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJ33s1Y4wFgd2dW8BoUDqOCa76_v-VNt_WJW_8g7YNaDXoZUw=s64-c-rp-mo-br100",
+                "reviews": 1,
+                "photos": 0
+            },
+            "snippet": "Настоящий профессионал своего дела просто Агонь (5.5),быстро и очень стильно,спасибо всем советую",
+            "extracted_snippet": {
+                "original": "Настоящий профессионал своего дела просто Агонь (5.5),быстро и очень стильно,спасибо всем советую",
+                "translated": "Справжній професіонал своєї справи просто Агонь (5.5), швидко та дуже стильно, дякую всім раджу"
+            },
+            "likes": 0
+        },
+        {
+            "position": 5,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2toNmNtZFVWRGQyUWxkVlZXZElla2Q1Y2xObVFrRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOkh6cmdUVDd2QldVVWdIekd5clNmQkE%7C%7C?hl=uk",
+            "rating": 1.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-28T04:18:01Z",
+            "iso_date_of_last_edit": "2026-07-28T04:18:01Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2toNmNtZFVWRGQyUWxkVlZXZElla2Q1Y2xObVFrRRAB",
+            "user": {
+                "name": "Иди Нахуй",
+                "link": "https://www.google.com/maps/contrib/114524943471827083737/reviews?hl=uk",
+                "contributor_id": "114524943471827083737",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJS-6XyDCZnj7e-4II8KiUagdW9dUMmgplzJp2iWpjXtAoXUQ=s64-c-rp-mo-br100",
+                "reviews": 1,
+                "photos": 0
+            },
+            "snippet": "0 из 5 просто все испортили придется пару месяцев в кепке ходить",
+            "extracted_snippet": {
+                "original": "0 из 5 просто все испортили придется пару месяцев в кепке ходить",
+                "translated": "0 з 5 просто всі зіпсували доведеться пару місяців у кепці ходити"
+            },
+            "details": {
+                "ціна": "1–500 ₴",
+                "послуги": "Послугу не вказано"
+            },
+            "likes": 0,
+            "response": {
+                "date": "4 місяці тому",
+                "iso_date_of_last_edit": "2026-07-28T06:25:20Z",
+                "snippet": "Доброго , можливо ви бот , бо ми не обслуговували клієнта з таким імʼям , проте дам відповідь . Одна зірочка це також оцінка і не 0. ",
+                "extracted_snippet": {
+                    "original": "Доброго , можливо ви бот , бо ми не обслуговували клієнта з таким імʼям , проте дам відповідь . Одна зірочка це також оцінка і не 0. "
+                }
+            }
+        },
+        {
+            "position": 6,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKZlNVOWFTRzVNUlhoWlpXMWhaR2hoZDA4NVMyYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOkJfSU9aSG5MRXhZZW1hZGhhd085S2c%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-27T16:18:04Z",
+            "iso_date_of_last_edit": "2026-07-27T16:18:04Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKZlNVOWFTRzVNUlhoWlpXMWhaR2hoZDA4NVMyYxAB",
+            "user": {
+                "name": "Alexander Ring",
+                "link": "https://www.google.com/maps/contrib/106488564333142752814/reviews?hl=uk",
+                "contributor_id": "106488564333142752814",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKJPfREdAxgNYqUM4tyD9x9KkvRfD5TynJlC14WOzLC9RN5QA=s64-c-rp-mo-ba12-br100",
+                "local_guide": true,
+                "reviews": 8,
+                "photos": 10
+            },
+            "snippet": "Сервис Супер 👌",
+            "extracted_snippet": {
+                "original": "Сервис Супер 👌",
+                "translated": "Обслуговування супер 👌"
+            },
+            "likes": 0
+        },
+        {
+            "position": 7,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWaldVUjBTRkEyUlVKV2VXVkZTM1ZIVFdOR1QxRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlVjWUR0SFA2RUJWeWVFS3VHTWNGT1E%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-27T15:41:32Z",
+            "iso_date_of_last_edit": "2026-07-27T15:41:32Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWaldVUjBTRkEyUlVKV2VXVkZTM1ZIVFdOR1QxRRAB",
+            "user": {
+                "name": "Александр Ринг",
+                "link": "https://www.google.com/maps/contrib/106872264265469265839/reviews?hl=uk",
+                "contributor_id": "106872264265469265839",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIZjLAWo_PPS7XGtUiMhhyMaC9YdbpbDPDXX5PlG_sszdh7HA=s64-c-rp-mo-br100",
+                "reviews": 0,
+                "photos": 0
+            },
+            "likes": 0,
+            "response": {
+                "date": "4 місяці тому",
+                "iso_date_of_last_edit": "2026-07-27T15:52:37Z",
+                "snippet": " дякуєм за оцінку , нам важлива ваша думка ",
+                "extracted_snippet": {
+                    "original": " дякуєм за оцінку , нам важлива ваша думка "
+                }
+            }
+        },
+        {
+            "position": 8,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21zNWFYQjRWbGMxVDJaMWF6ZENUbGh1VWpKSWJVRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOms5aXB4Vlc1T2Z1azdCTlhuUjJIbUE%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-21T14:48:47Z",
+            "iso_date_of_last_edit": "2026-07-21T14:48:47Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21zNWFYQjRWbGMxVDJaMWF6ZENUbGh1VWpKSWJVRRAB",
+            "user": {
+                "name": "Максим Олегович",
+                "link": "https://www.google.com/maps/contrib/104187761152280375700/reviews?hl=uk",
+                "contributor_id": "104187761152280375700",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJFIaQaslfmy7hbSj8TbC74MFqsnYXSaKKoWpLN3bl64bp8jg=s64-c-rp-mo-br100",
+                "reviews": 3,
+                "photos": 0
+            },
+            "snippet": "Це було неймовірно та весело. Все якісно та классно…",
+            "extracted_snippet": {
+                "original": "Це було неймовірно та весело. Все якісно та классно…"
+            },
+            "details": {
+                "ціна": "500–1 000 ₴"
+            },
+            "likes": 0,
+            "response": {
+                "date": "4 місяці тому",
+                "iso_date_of_last_edit": "2026-07-27T15:53:09Z",
+                "snippet": "Дякуєм за оцінку , нам важлива ваша думка ",
+                "extracted_snippet": {
+                    "original": "Дякуєм за оцінку , нам важлива ваша думка "
+                }
+            }
+        },
+        {
+            "position": 9,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25rNVgwTnJTRFJOZEdOZk1UZGxVME5YUm5KWVYxRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOnk5X0NrSDRNdGNfMTdlU0NXRnJYV1E%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-06T12:21:23Z",
+            "iso_date_of_last_edit": "2026-07-06T12:21:23Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25rNVgwTnJTRFJOZEdOZk1UZGxVME5YUm5KWVYxRRAB",
+            "user": {
+                "name": "Юрій",
+                "link": "https://www.google.com/maps/contrib/117794140469682892082/reviews?hl=uk",
+                "contributor_id": "117794140469682892082",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocKQMcHMUIJXQUKhR6cRewgL68lsHk-AgvPRL0455OENeXH6jQ=s64-c-rp-mo-br100",
+                "reviews": 1,
+                "photos": 0
+            },
+            "snippet": "Пані Юлія справжній професіонал своєї справи. Все сподобалось!",
+            "extracted_snippet": {
+                "original": "Пані Юлія справжній професіонал своєї справи. Все сподобалось!"
+            },
+            "likes": 0,
+            "response": {
+                "date": "4 місяці тому",
+                "iso_date_of_last_edit": "2026-07-06T16:51:36Z",
+                "snippet": "Дякуємо ",
+                "extracted_snippet": {
+                    "original": "Дякуємо "
+                }
+            }
+        },
+        {
+            "position": 10,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WelYwSlVabUZrUkhrMFVEZG9kME52WTJ0U05GRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOmVzV0JUZmFkRHk0UDdod0NvY2tSNFE%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-03T16:50:46Z",
+            "iso_date_of_last_edit": "2026-07-03T16:50:46Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WelYwSlVabUZrUkhrMFVEZG9kME52WTJ0U05GRRAB",
+            "user": {
+                "name": "Макс Сілецький",
+                "link": "https://www.google.com/maps/contrib/115631114005557236518/reviews?hl=uk",
+                "contributor_id": "115631114005557236518",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLzevzouIyCNqQwCU0xP7CJFywJkWzpYMJ3pwXfg4Tv7O5pCg=s64-c-rp-mo-br100",
+                "reviews": 3,
+                "photos": 0
+            },
+            "snippet": "Крутий майстер, відчувається професійний підхід.\nЧас пролітає бистро і покидаєш місце із посмішкою та гарним результатом",
+            "extracted_snippet": {
+                "original": "Крутий майстер, відчувається професійний підхід.\nЧас пролітає бистро і покидаєш місце із посмішкою та гарним результатом"
+            },
+            "likes": 0,
+            "response": {
+                "date": "4 місяці тому",
+                "iso_date_of_last_edit": "2026-07-27T15:53:33Z",
+                "snippet": "Дякуєм за оцінку , нам важлива ваша думка ",
+                "extracted_snippet": {
+                    "original": "Дякуєм за оцінку , нам важлива ваша думка "
+                }
+            }
+        },
+        {
+            "position": 11,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOcWFqQlRZWEEwTldoUVVHUnFZamQ2UWkxTlluYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlNqajBTYXA0NWhQUGRqYjd6Qi1NYnc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "4 місяці тому",
+            "iso_date": "2026-07-03T15:27:43Z",
+            "iso_date_of_last_edit": "2026-07-03T15:27:43Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xOcWFqQlRZWEEwTldoUVVHUnFZamQ2UWkxTlluYxAB",
+            "user": {
+                "name": "Данил Повякало",
+                "link": "https://www.google.com/maps/contrib/111447874970976355741/reviews?hl=uk",
+                "contributor_id": "111447874970976355741",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVEvyY9rAV0LOqekJZ7yS3SEj64QvGN1CWfpzIuHgVkfBlVzeV4=s64-c-rp-mo-br100",
+                "reviews": 3,
+                "photos": 0
+            },
+            "snippet": "Мастер своего дела! Очень понравилась Юлина работа!",
+            "extracted_snippet": {
+                "original": "Мастер своего дела! Очень понравилась Юлина работа!",
+                "translated": "Майстер своєї справи! Дуже сподобалася робота Юлії!"
+            },
+            "likes": 0
+        },
+        {
+            "position": 12,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21odU1saFlWVEJDVDB0V1oxRnNNM05RZG5VNU5GRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOmhuMlhYVTBCT0tWZ1FsM3NQdnU5NFE%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "5 місяців тому",
+            "iso_date": "2026-06-17T12:03:00Z",
+            "iso_date_of_last_edit": "2026-06-17T12:03:00Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21odU1saFlWVEJDVDB0V1oxRnNNM05RZG5VNU5GRRAB",
+            "user": {
+                "name": "Григорій Дворський",
+                "link": "https://www.google.com/maps/contrib/113249536544859392959/reviews?hl=uk",
+                "contributor_id": "113249536544859392959",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLEneoE_yy5j7-7Ea6irNHVkJJMQvKMexUnLis_mV42lC_SwQ=s64-c-rp-mo-br100",
+                "reviews": 0,
+                "photos": 0
+            },
+            "likes": 0,
+            "response": {
+                "date": "5 місяців тому",
+                "iso_date_of_last_edit": "2026-06-17T14:42:59Z",
+                "snippet": "Дякуєм , за оцінку нашої роботи ",
+                "extracted_snippet": {
+                    "original": "Дякуєм , за оцінку нашої роботи "
+                }
+            }
+        },
+        {
+            "position": 13,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214QlJVaG9kVGRtWmt0Nk1HaE1jVkZ1YVU1WVQyYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOmxBRUhodTdmZkt6MGhMcVFuaU5YT2c%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "6 місяців тому",
+            "iso_date": "2026-05-20T16:30:31Z",
+            "iso_date_of_last_edit": "2026-05-20T16:30:31Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT214QlJVaG9kVGRtWmt0Nk1HaE1jVkZ1YVU1WVQyYxAB",
+            "user": {
+                "name": "Oleksandr Radchenko",
+                "link": "https://www.google.com/maps/contrib/106850011556621765328/reviews?hl=uk",
+                "contributor_id": "106850011556621765328",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocL6oDfma1tkZRrdV7YBkbfYKyXqZtuc1wda45zYm85YWS-lji8=s64-c-rp-mo-br100",
+                "reviews": 2,
+                "photos": 0
+            },
+            "details": {
+                "послуги": "Послугу не вказано"
+            },
+            "likes": 0,
+            "response": {
+                "date": "5 місяців тому",
+                "iso_date_of_last_edit": "2026-06-12T10:49:35Z",
+                "snippet": "Дякую , нам важлива ваша оцінка ",
+                "extracted_snippet": {
+                    "original": "Дякую , нам важлива ваша оцінка "
+                }
+            }
+        },
+        {
+            "position": 14,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xWNVEySnFaRmRaT0ZVdGExTmxZVWxVUlhKWVQwRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlV5Q2JqZFdZOFUta1NlYUlURXJYT0E%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "6 місяців тому",
+            "iso_date": "2026-05-06T22:17:21Z",
+            "iso_date_of_last_edit": "2026-05-06T22:17:21Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWNVEySnFaRmRaT0ZVdGExTmxZVWxVUlhKWVQwRRAB",
+            "user": {
+                "name": "Максим Денисов",
+                "link": "https://www.google.com/maps/contrib/100358500914427360754/reviews?hl=uk",
+                "contributor_id": "100358500914427360754",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLAlf19IWoGBKuzqNiBDMULZID6jAS7Jd39mtp5OM4uQit_Cw=s64-c-rp-mo-br100",
+                "reviews": 3,
+                "photos": 0
+            },
+            "snippet": "Все було добре, за можливості планую завітати знов",
+            "extracted_snippet": {
+                "original": "Все було добре, за можливості планую завітати знов"
+            },
+            "likes": 0
+        },
+        {
+            "position": 15,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xoWWQwdGFVbnBIY2tacU4za3hPVVk1UzBGb2VuYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlhYd0taUnpHckZqN3kxOUY5S0Foenc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-25T15:05:11Z",
+            "iso_date_of_last_edit": "2026-03-25T15:05:11Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xoWWQwdGFVbnBIY2tacU4za3hPVVk1UzBGb2VuYxAB",
+            "user": {
+                "name": "Давид",
+                "link": "https://www.google.com/maps/contrib/102071169519437907520/reviews?hl=uk",
+                "contributor_id": "102071169519437907520",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXRndhasp9ZNllWjzJUbMd7dIz7kJ4swCH_fHjYuGUwfCbyx6oL=s64-c-rp-mo-br100",
+                "reviews": 4,
+                "photos": 0
+            },
+            "snippet": "Хочу щиро подякувати барберу Юлії за чудову роботу! Вона  справжній професіонал своєї справи: уважна до деталей, завжди враховує побажання клієнта і водночас може порадити, як буде краще. Атмосфера під час стрижки дуже приємна та комфортна, час минає непомітно.\n\nОбов’язково рекомендую всім, хто шукає якісного барбера!",
+            "extracted_snippet": {
+                "original": "Хочу щиро подякувати барберу Юлії за чудову роботу! Вона  справжній професіонал своєї справи: уважна до деталей, завжди враховує побажання клієнта і водночас може порадити, як буде краще. Атмосфера під час стрижки дуже приємна та комфортна, час минає непомітно.\n\nОбов’язково рекомендую всім, хто шукає якісного барбера!"
+            },
+            "likes": 0
+        },
+        {
+            "position": 16,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xBeWIwNDBiMnRYTWs1c1pXVndVR0o0UVMxWWVtYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlAyb040b2tXMk5sZWVwUGJ4QS1Yemc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-23T12:41:41Z",
+            "iso_date_of_last_edit": "2026-03-23T12:41:41Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xBeWIwNDBiMnRYTWs1c1pXVndVR0o0UVMxWWVtYxAB",
+            "user": {
+                "name": "Олег Билым",
+                "link": "https://www.google.com/maps/contrib/106564627921956605800/reviews?hl=uk",
+                "contributor_id": "106564627921956605800",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJA3c5JoY6H32b_qSp4gwzIlZMUdszwc1fa47AJD7H1a7tKuQ=s64-c-rp-mo-br100",
+                "reviews": 1,
+                "photos": 0
+            },
+            "snippet": "Сервіс , косметика , майстерність … супер вражений … дякую",
+            "extracted_snippet": {
+                "original": "Сервіс , косметика , майстерність … супер вражений … дякую"
+            },
+            "likes": 0
+        },
+        {
+            "position": 17,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2twdFdHdGFYMGxmWm1FMVNtMTJlbGRGUkd0MVZGRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOkptWGtaX0lfZmE1Sm12eldFRGt1VFE%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-23T07:18:11Z",
+            "iso_date_of_last_edit": "2026-03-23T07:18:11Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2twdFdHdGFYMGxmWm1FMVNtMTJlbGRGUkd0MVZGRRAB",
+            "user": {
+                "name": "Oleksandr",
+                "link": "https://www.google.com/maps/contrib/103979593572291282044/reviews?hl=uk",
+                "contributor_id": "103979593572291282044",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjUJXfL3y6WmxSza4VqXe1h67BYm1QeCdZIWEpr6w7DeVhm1ZYpe=s64-c-rp-mo-br100",
+                "reviews": 2,
+                "photos": 0
+            },
+            "snippet": "Якщо хочете круту та стильну стрижку, то обовязково завітайте до Юлії) Майстерність просто вражає. Все на вищому рівні! Всім рекомедую)",
+            "extracted_snippet": {
+                "original": "Якщо хочете круту та стильну стрижку, то обовязково завітайте до Юлії) Майстерність просто вражає. Все на вищому рівні! Всім рекомедую)"
+            },
+            "likes": 0
+        },
+        {
+            "position": 18,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKTmIyeEZjbEJzZUMxNGVrWmxRbFoxTUdzeVltYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlJNb2xFclBseC14ekZlQlZ1MGsyYmc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-22T14:35:02Z",
+            "iso_date_of_last_edit": "2026-03-22T14:35:02Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKTmIyeEZjbEJzZUMxNGVrWmxRbFoxTUdzeVltYxAB",
+            "user": {
+                "name": "Vadym S",
+                "link": "https://www.google.com/maps/contrib/115344245788534229090/reviews?hl=uk",
+                "contributor_id": "115344245788534229090",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocLHufNr7dQcXy3jbR2zGG9jEGoFipdabFfzVO3OXp5DA5Kz=s64-c-rp-mo-br100",
+                "reviews": 3,
+                "photos": 0
+            },
+            "snippet": "Все на вищому рівні 👍",
+            "extracted_snippet": {
+                "original": "Все на вищому рівні 👍"
+            },
+            "likes": 0
+        },
+        {
+            "position": 19,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tJdGRrbFFaMGxaYjNCTlMzWjVkRlpOYURCS1ZWRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOkItdklQZ0lZb3BNS3Z5dFZNaDBKVVE%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-20T17:36:21Z",
+            "iso_date_of_last_edit": "2026-03-20T17:36:21Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tJdGRrbFFaMGxaYjNCTlMzWjVkRlpOYURCS1ZWRRAB",
+            "user": {
+                "name": "ты кто",
+                "link": "https://www.google.com/maps/contrib/102208561539939263156/reviews?hl=uk",
+                "contributor_id": "102208561539939263156",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjVqTzQDgkgh_VCmdPm3qWr9TLAqpojHVF7GOno1ko5YQZzOSg=s64-c-rp-mo-br100",
+                "reviews": 1,
+                "photos": 0
+            },
+            "snippet": "Дуже крутий салон, залишився задоволений послугами!",
+            "extracted_snippet": {
+                "original": "Дуже крутий салон, залишився задоволений послугами!"
+            },
+            "likes": 0
+        },
+        {
+            "position": 20,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tKamFIaHNXWFpuYjNWQ1REQkxTM1Z0WTFObFpVRRAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOkJjaHhsWXZnb3VCTDBLS3VtY1NlZUE%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-20T16:56:24Z",
+            "iso_date_of_last_edit": "2026-03-20T16:56:24Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tKamFIaHNXWFpuYjNWQ1REQkxTM1Z0WTFObFpVRRAB",
+            "user": {
+                "name": "Артем Остапенко",
+                "link": "https://www.google.com/maps/contrib/101356563275508808538/reviews?hl=uk",
+                "contributor_id": "101356563275508808538",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocJCUD66uTMijFINtuvmpx8VBo9-2b8U2LPp_BKLv6FN_dgpTQ=s64-c-rp-mo-br100",
+                "reviews": 2,
+                "photos": 3
+            },
+            "likes": 0
+        },
+        {
+            "position": 21,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGcU9WSmFOMXAyU2tWUWVHTjVTemRWUlU5R1EzYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlFqOVJaN1p2SkVQeGN5SzdVRU9GQ3c%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-20T16:36:04Z",
+            "iso_date_of_last_edit": "2026-03-20T16:36:04Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGcU9WSmFOMXAyU2tWUWVHTjVTemRWUlU5R1EzYxAB",
+            "user": {
+                "name": "Макс",
+                "link": "https://www.google.com/maps/contrib/101605300628838048360/reviews?hl=uk",
+                "contributor_id": "101605300628838048360",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIYGPb915J-3p96NnKdvofvO4Hu1dKOBaOzIS0GlDZkB4MjMA=s64-c-rp-mo-br100",
+                "reviews": 2,
+                "photos": 0
+            },
+            "snippet": "Даже гарне",
+            "extracted_snippet": {
+                "original": "Даже гарне"
+            },
+            "likes": 0
+        },
+        {
+            "position": 22,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkak5rRm9ZVlpOWWxjMk5qUkNiWFpMWmtGR2RIYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOkdjNkFoYVZNYlc2NjRCbXZLZkFGdHc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-20T16:30:53Z",
+            "iso_date_of_last_edit": "2026-03-20T16:30:53Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tkak5rRm9ZVlpOWWxjMk5qUkNiWFpMWmtGR2RIYxAB",
+            "user": {
+                "name": "Nazar Batrak",
+                "link": "https://www.google.com/maps/contrib/105868198834629646856/reviews?hl=uk",
+                "contributor_id": "105868198834629646856",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjV5t9qfiwk9WMHOj7x1aM4YswR93chNPWWndeQpISLvn-F4iS1r=s64-c-rp-mo-br100",
+                "reviews": 0,
+                "photos": 0
+            },
+            "likes": 0
+        },
+        {
+            "position": 23,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21GSFJYSTJkVFpHZGs1WGExWkdWME5rTFdOWlZYYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOmFHRXI2dTZGdk5Xa1ZGV0NkLWNZVXc%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-20T12:25:51Z",
+            "iso_date_of_last_edit": "2026-03-20T12:25:51Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21GSFJYSTJkVFpHZGs1WGExWkdWME5rTFdOWlZYYxAB",
+            "user": {
+                "name": "Аліса Царенко",
+                "link": "https://www.google.com/maps/contrib/105657402300080341075/reviews?hl=uk",
+                "contributor_id": "105657402300080341075",
+                "thumbnail": "https://lh3.googleusercontent.com/a/ACg8ocIi5pntZVNy6MXoyiSFyBbAhA37FLCHtvx1iCqM41T4xb62vQ=s64-c-rp-mo-br100",
+                "reviews": 1,
+                "photos": 0
+            },
+            "snippet": "Бездоганно!атмосфера комфорт😍",
+            "extracted_snippet": {
+                "original": "Бездоганно!атмосфера комфорт😍"
+            },
+            "likes": 0
+        },
+        {
+            "position": 24,
+            "link": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xGYWJVTjNVbXRMVGxWR2JtdGFkR0pEVDBabVIyYxAB!2m1!1s0x0:0x8441d0e9e9ee6c47!3m1!1s2@1:CAIQACodChtycF9oOlFabUN3UmtLTlVGbmtadGJDT0ZmR2c%7C%7C?hl=uk",
+            "rating": 5.0,
+            "date": "8 місяців тому",
+            "iso_date": "2026-03-10T14:47:36Z",
+            "iso_date_of_last_edit": "2026-03-10T14:47:36Z",
+            "source": "Google",
+            "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xGYWJVTjNVbXRMVGxWR2JtdGFkR0pEVDBabVIyYxAB",
+            "user": {
+                "name": "Саша Shmal (13)",
+                "link": "https://www.google.com/maps/contrib/110175478246536916467/reviews?hl=uk",
+                "contributor_id": "110175478246536916467",
+                "thumbnail": "https://lh3.googleusercontent.com/a-/ALV-UjXk_4F_-k0qOZP7P6Z7qj7zFOHoZwrkSaGgqdNZBENA6biXBsoD-Q=s64-c-rp-mo-br100",
+                "reviews": 2,
+                "photos": 0
+            },
+            "snippet": "Все чудово 💕",
+            "extracted_snippet": {
+                "original": "Все чудово 💕"
+            },
+            "likes": 0
+        }
+    ]
+}
